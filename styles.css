@@ -24,6 +24,8 @@ body {
 a { color: inherit; text-decoration: none; }
 ul { list-style: none; }
 img { display: block; }
+/* <picture> wrappers add no box of their own, so images lay out exactly as before */
+picture { display: contents; }
 
 .container {
   width: 100%;
@@ -610,7 +612,7 @@ body.talk-open { overflow: hidden; }
    as the other projects, so the card keeps equal padding on the right and bottom */
 @media (min-width: 861px) {
   .project-media.has-phone { margin-left: 0; margin-bottom: 0; border: 0; box-shadow: none; background: none; }
-  .project-media.has-phone > img:first-child {
+  .project-media.has-phone .site-shot {
     position: absolute; left: 0; top: 0;
     width: 89.66%; height: auto; aspect-ratio: 580 / 334;
     border: 1px solid #d8e0e8; box-shadow: 0 6px 20px rgba(0, 0, 0, .08); background: #fff;

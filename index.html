@@ -75,7 +75,11 @@
       <div class="hero-art" aria-hidden="true">
         <img class="art-circle" src="images/circle.svg" width="220" height="220" alt="" />
         <div class="art-frame">
-          <img class="art-portrait" src="images/portrait.png" alt="" />
+          <picture>
+            <source type="image/avif" srcset="images/portrait-720.avif 720w, images/portrait-1051.avif 1051w" sizes="(max-width: 860px) calc(72vw - 29px), (max-width: 1200px) 347px, 500px" />
+            <source type="image/webp" srcset="images/portrait-720.webp 720w, images/portrait-1051.webp 1051w" sizes="(max-width: 860px) calc(72vw - 29px), (max-width: 1200px) 347px, 500px" />
+            <img class="art-portrait" src="images/portrait.png" width="1051" height="1600" alt="" fetchpriority="high" />
+          </picture>
           <img class="art-spark" src="images/spark-a1.svg" width="46.6905" height="5" alt="" style="--x:417.4;--y:106.1;--w:46.6905;transform:rotate(-69.83deg)" />
           <img class="art-spark" src="images/spark-a2.svg" width="60.0333" height="5" alt="" style="--x:457;--y:173.3;--w:60.0333;transform:rotate(-171.6deg)" />
           <img class="art-spark" src="images/spark-a3.svg" width="50.9117" height="5" alt="" style="--x:451.7;--y:135.7;--w:50.9117;transform:rotate(-34.69deg)" />
@@ -93,7 +97,11 @@
         <h3>PatientLab</h3>
         <p class="project-desc">Making laboratory tests easier to understand, explore and navigate.</p>
         <div class="project-media">
-          <img src="images/patientlab.jpg" alt="PatientLab website homepage" class="contain" loading="lazy" />
+          <picture>
+            <source type="image/avif" srcset="images/patientlab-800.avif 800w, images/patientlab-1400.avif 1400w" sizes="(max-width: 860px) calc(100vw - 40px), (max-width: 1200px) calc(100vw - 176px), 580px" />
+            <source type="image/webp" srcset="images/patientlab-800.webp 800w, images/patientlab-1400.webp 1400w" sizes="(max-width: 860px) calc(100vw - 40px), (max-width: 1200px) calc(100vw - 176px), 580px" />
+            <img src="images/patientlab.jpg" width="1400" height="805" alt="PatientLab website homepage" class="contain" loading="lazy" decoding="async" />
+          </picture>
         </div>
         <ul class="tags">
           <li>Product Design</li><li>UX Research</li><li>UI Design</li><li>Frontend</li>
@@ -106,7 +114,11 @@
         <h3>Scallion</h3>
         <p class="project-desc">A self-initiated website concept for an architecture studio, exploring editorial typography, refined layouts and visual storytelling.</p>
         <div class="project-media">
-          <img src="images/scallion.jpg" alt="Scallion architecture studio website" loading="lazy" />
+          <picture>
+            <source type="image/avif" srcset="images/scallion-800.avif 800w, images/scallion-1400.avif 1400w" sizes="(max-width: 860px) calc(100vw - 40px), (max-width: 1200px) calc(100vw - 176px), 580px" />
+            <source type="image/webp" srcset="images/scallion-800.webp 800w, images/scallion-1400.webp 1400w" sizes="(max-width: 860px) calc(100vw - 40px), (max-width: 1200px) calc(100vw - 176px), 580px" />
+            <img src="images/scallion.jpg" width="1400" height="805" alt="Scallion architecture studio website" loading="lazy" decoding="async" />
+          </picture>
         </div>
         <ul class="tags">
           <li>Web Design</li><li>UI Design</li><li>Responsive Design</li><li>Frontend</li>
@@ -119,8 +131,16 @@
         <h3>Harmony</h3>
         <p class="project-desc">A mental health app and companion website designed to make mental health support and resources more accessible.</p>
         <div class="project-media has-phone">
-          <img src="images/harmony.jpg" alt="Harmony companion website" loading="lazy" />
-          <img src="images/harmony-phone.png" alt="Harmony mobile app screen" class="phone" loading="lazy" />
+          <picture>
+            <source type="image/avif" srcset="images/harmony-800.avif 800w, images/harmony-1400.avif 1400w" sizes="(max-width: 860px) calc(100vw - 40px), (max-width: 1200px) calc(100vw - 176px), 580px" />
+            <source type="image/webp" srcset="images/harmony-800.webp 800w, images/harmony-1400.webp 1400w" sizes="(max-width: 860px) calc(100vw - 40px), (max-width: 1200px) calc(100vw - 176px), 580px" />
+            <img src="images/harmony.jpg" width="1400" height="836" alt="Harmony companion website" class="site-shot" loading="lazy" decoding="async" />
+          </picture>
+          <picture>
+            <source type="image/avif" srcset="images/harmony-phone-283.avif" />
+            <source type="image/webp" srcset="images/harmony-phone-283.webp" />
+            <img src="images/harmony-phone.png" width="283" height="600" alt="Harmony mobile app screen" class="phone" loading="lazy" decoding="async" />
+          </picture>
         </div>
         <ul class="tags">
           <li>Mental Health</li><li>Mobile App</li><li>UI/UX Design</li><li>Responsive Web</li>
