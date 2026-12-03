@@ -1,0 +1,17 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets
+.env
+.env.*
+
+# Dependencies and builds (none today, kept for safety)
+node_modules/
+dist/
+build/
+
+# Vercel
+.vercel/
